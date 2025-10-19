@@ -1,0 +1,55 @@
+html{
+    background-color: rgb(10, 10, 10);
+    height: 10000;
+}
+header{
+    color: rgb(241, 228, 80);
+}
+
+
+
+
+.global-nav{
+    background-color: rgb(142, 79, 28);
+    padding: 10px;
+    border-style:double;
+    border-color: rgb(243, 227, 56);
+    padding: 10, 10, 10, 10;
+    color: blanchedalmond;
+}
+.about-dogs{
+    background-color:rgb(142, 79, 28);
+    color:blanchedalmond;
+}
+.dog-list{
+    list-style: disc;
+}
+
+
+
+
+.nav-uwm{
+    background-color: rgb(243, 227, 56);
+    color: rgb(9, 9, 8);
+    margin: 20;
+}
+.abbr{
+    text-decoration: none;
+}
+.footer-nav{
+    background-color:rgb(243, 227, 56);
+}
+.article{
+    background-color:rgb(51, 51, 51);
+    color: rgb(243, 227, 56);
+}
+.para{
+    color: #fffad1;
+}
+.link{
+    color: rgb(244, 239, 153);
+}
+.end-aside{
+    background-color: rgb(243, 227, 56);
+    color: rgb(10, 10, 10);
+}
